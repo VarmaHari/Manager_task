@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "title": "Learn Java",
+        "description": "API",
+        "priority": "high",
+        "due_date": "10/05/2026",
+        "status": "pending"
+    },
+    {
+        "id": 2,
+        "title": "Hariom",
+        "description": "new desc",
+        "priority": "low",
+        "due_date": "08/06/2025",
+        "status": "hold"
+    },
+    {
+        "id": 3,
+        "title": "Farid",
+        "description": "America",
+        "priority": "medium",
+        "status": "pending",
+        "due_date": "3/7/2026",
+        "created_at": "03/06/2026"
+    },
+    {
+        "id": 4,
+        "title": "Laxman",
+        "description": "village",
+        "priority": "low",
+        "status": "pending",
+        "due_date": "10/2/2026",
+        "created_at": "08/05/2026"
+    },
+    {
+        "id": 5,
+        "title": "Learn Python",
+        "description": "Practice REST API",
+        "priority": "high",
+        "status": "pending",
+        "due_date": "10/05/2026",
+        "created_at": "08/05/2026"
+    },
+    {
+        "id": 6,
+        "title": "Study Python",
+        "description": "Practice REST API",
+        "priority": "",
+        "status": "hold",
+        "due_date": "10/05/2026",
+        "created_at": "08/05/2026"
+    },
+    {
+        "id": 7,
+        "title": "Study Python",
+        "description": "Practice REST API",
+        "priority": "kumble",
+        "status": "hold",
+        "due_date": "10/05/2026",
+        "created_at": "08/05/2026"
+    },
+    {
+        "id": 8,
+        "title": "Kirti",
+        "description": "Garba nights",
+        "priority": "Low",
+        "status": "completed",
+        "due_date": "10/05/2026",
+        "created_at": "08/05/2026"
+    }
+]
