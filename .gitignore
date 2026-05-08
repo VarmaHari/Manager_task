@@ -1,1 +1,9 @@
-myenv/*
+# Virtual Environment
+myenv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
